@@ -1,0 +1,48 @@
+# Envío diario desde GitHub Actions (no necesitas tener tu PC encendida).
+# Configura los secretos en: Settings > Secrets and variables > Actions.
+# Hora: cron en UTC. 13:00 UTC = 9:00 a. m. en Venezuela (UTC-4), de lunes a viernes.
+name: Indicadores BCV diarios
+
+on:
+  schedule:
+    - cron: '0 13 * * 1-5'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci || npm install
+      - name: Consultar BCV y enviar resumen
+        env:
+          TZ: America/Caracas
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_SECURE: ${{ secrets.SMTP_SECURE }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          WHATSAPP_PROVIDER: ${{ secrets.WHATSAPP_PROVIDER }}
+          WHATSAPP_PHONE: ${{ secrets.WHATSAPP_PHONE }}
+          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+          TWILIO_ACCOUNT_SID: ${{ secrets.TWILIO_ACCOUNT_SID }}
+          TWILIO_AUTH_TOKEN: ${{ secrets.TWILIO_AUTH_TOKEN }}
+          TWILIO_WHATSAPP_FROM: ${{ secrets.TWILIO_WHATSAPP_FROM }}
+          BCV_ALLOW_INSECURE_TLS: ${{ secrets.BCV_ALLOW_INSECURE_TLS }}
+        run: node scripts/daily.js
+      - name: Guardar histórico
+        if: always()
+        run: |
+          git config user.name "bcv-bot"
+          git config user.email "bcv-bot@users.noreply.github.com"
+          git add data/history.json
+          git diff --cached --quiet || (git commit -m "Histórico BCV $(date +%F)" && git push)

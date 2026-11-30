@@ -1,0 +1,26 @@
+{
+  "name": "bcv-monitor",
+  "version": "1.0.0",
+  "description": "Dashboard de Dólar BCV, Euro BCV, UVC e IDI con envío diario por correo y WhatsApp",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "daily": "node scripts/daily.js",
+    "fetch": "node scripts/daily.js --no-notify",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0",
+    "chart.js": "^4.4.1",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.16",
+    "undici": "^6.21.0"
+  }
+}

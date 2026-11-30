@@ -1,0 +1,4402 @@
+[
+  {
+    "date": "2025-11-12",
+    "fetchedAt": "2025-11-12T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 481.4583,
+    "eur": 526.0333,
+    "uvc": 2.3538,
+    "idi": 2.3538
+  },
+  {
+    "date": "2025-11-13",
+    "fetchedAt": "2025-11-13T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 483.0551,
+    "eur": 528.0591,
+    "uvc": 2.3616,
+    "idi": 2.3616
+  },
+  {
+    "date": "2025-11-14",
+    "fetchedAt": "2025-11-14T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 484.7953,
+    "eur": 530.2426,
+    "uvc": 2.3701,
+    "idi": 2.3701
+  },
+  {
+    "date": "2025-11-17",
+    "fetchedAt": "2025-11-17T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 486.6553,
+    "eur": 532.5579,
+    "uvc": 2.3792,
+    "idi": 2.3792
+  },
+  {
+    "date": "2025-11-18",
+    "fetchedAt": "2025-11-18T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 488.6025,
+    "eur": 534.9688,
+    "uvc": 2.3888,
+    "idi": 2.3888
+  },
+  {
+    "date": "2025-11-19",
+    "fetchedAt": "2025-11-19T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 490.5972,
+    "eur": 537.4314,
+    "uvc": 2.3985,
+    "idi": 2.3985
+  },
+  {
+    "date": "2025-11-20",
+    "fetchedAt": "2025-11-20T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 492.5952,
+    "eur": 539.897,
+    "uvc": 2.4083,
+    "idi": 2.4083
+  },
+  {
+    "date": "2025-11-21",
+    "fetchedAt": "2025-11-21T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 494.5509,
+    "eur": 542.3149,
+    "uvc": 2.4178,
+    "idi": 2.4178
+  },
+  {
+    "date": "2025-11-24",
+    "fetchedAt": "2025-11-24T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 496.4202,
+    "eur": 544.6364,
+    "uvc": 2.427,
+    "idi": 2.427
+  },
+  {
+    "date": "2025-11-25",
+    "fetchedAt": "2025-11-25T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 498.1641,
+    "eur": 546.8178,
+    "uvc": 2.4355,
+    "idi": 2.4355
+  },
+  {
+    "date": "2025-11-26",
+    "fetchedAt": "2025-11-26T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 499.7507,
+    "eur": 548.8234,
+    "uvc": 2.4433,
+    "idi": 2.4433
+  },
+  {
+    "date": "2025-11-27",
+    "fetchedAt": "2025-11-27T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 501.1584,
+    "eur": 550.6287,
+    "uvc": 2.4501,
+    "idi": 2.4501
+  },
+  {
+    "date": "2025-11-28",
+    "fetchedAt": "2025-11-28T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 502.3767,
+    "eur": 552.2215,
+    "uvc": 2.4561,
+    "idi": 2.4561
+  },
+  {
+    "date": "2025-12-01",
+    "fetchedAt": "2025-12-01T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 503.4076,
+    "eur": 553.6031,
+    "uvc": 2.4611,
+    "idi": 2.4611
+  },
+  {
+    "date": "2025-12-02",
+    "fetchedAt": "2025-12-02T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 504.2651,
+    "eur": 554.7881,
+    "uvc": 2.4653,
+    "idi": 2.4653
+  },
+  {
+    "date": "2025-12-03",
+    "fetchedAt": "2025-12-03T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 504.9743,
+    "eur": 555.8035,
+    "uvc": 2.4688,
+    "idi": 2.4688
+  },
+  {
+    "date": "2025-12-04",
+    "fetchedAt": "2025-12-04T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 505.5693,
+    "eur": 556.6864,
+    "uvc": 2.4717,
+    "idi": 2.4717
+  },
+  {
+    "date": "2025-12-05",
+    "fetchedAt": "2025-12-05T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 506.0911,
+    "eur": 557.4811,
+    "uvc": 2.4743,
+    "idi": 2.4743
+  },
+  {
+    "date": "2025-12-08",
+    "fetchedAt": "2025-12-08T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 506.5842,
+    "eur": 558.2362,
+    "uvc": 2.4767,
+    "idi": 2.4767
+  },
+  {
+    "date": "2025-12-09",
+    "fetchedAt": "2025-12-09T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 507.0935,
+    "eur": 559.0009,
+    "uvc": 2.4792,
+    "idi": 2.4792
+  },
+  {
+    "date": "2025-12-10",
+    "fetchedAt": "2025-12-10T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 507.6613,
+    "eur": 559.8212,
+    "uvc": 2.4819,
+    "idi": 2.4819
+  },
+  {
+    "date": "2025-12-11",
+    "fetchedAt": "2025-12-11T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 508.3239,
+    "eur": 560.7372,
+    "uvc": 2.4852,
+    "idi": 2.4852
+  },
+  {
+    "date": "2025-12-12",
+    "fetchedAt": "2025-12-12T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 509.1096,
+    "eur": 561.7797,
+    "uvc": 2.489,
+    "idi": 2.489
+  },
+  {
+    "date": "2025-12-15",
+    "fetchedAt": "2025-12-15T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 510.0367,
+    "eur": 562.9686,
+    "uvc": 2.4935,
+    "idi": 2.4935
+  },
+  {
+    "date": "2025-12-16",
+    "fetchedAt": "2025-12-16T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 511.1122,
+    "eur": 564.3115,
+    "uvc": 2.4988,
+    "idi": 2.4988
+  },
+  {
+    "date": "2025-12-17",
+    "fetchedAt": "2025-12-17T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 512.3314,
+    "eur": 565.8031,
+    "uvc": 2.5048,
+    "idi": 2.5048
+  },
+  {
+    "date": "2025-12-18",
+    "fetchedAt": "2025-12-18T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 513.6788,
+    "eur": 567.4259,
+    "uvc": 2.5113,
+    "idi": 2.5113
+  },
+  {
+    "date": "2025-12-19",
+    "fetchedAt": "2025-12-19T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 515.1289,
+    "eur": 569.1516,
+    "uvc": 2.5184,
+    "idi": 2.5184
+  },
+  {
+    "date": "2025-12-22",
+    "fetchedAt": "2025-12-22T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 516.6484,
+    "eur": 570.9431,
+    "uvc": 2.5259,
+    "idi": 2.5259
+  },
+  {
+    "date": "2025-12-23",
+    "fetchedAt": "2025-12-23T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 518.1985,
+    "eur": 572.7574,
+    "uvc": 2.5334,
+    "idi": 2.5334
+  },
+  {
+    "date": "2025-12-24",
+    "fetchedAt": "2025-12-24T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 519.7382,
+    "eur": 574.5489,
+    "uvc": 2.541,
+    "idi": 2.541
+  },
+  {
+    "date": "2025-12-25",
+    "fetchedAt": "2025-12-25T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 521.2274,
+    "eur": 576.2728,
+    "uvc": 2.5483,
+    "idi": 2.5483
+  },
+  {
+    "date": "2025-12-26",
+    "fetchedAt": "2025-12-26T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 522.6298,
+    "eur": 577.8887,
+    "uvc": 2.5551,
+    "idi": 2.5551
+  },
+  {
+    "date": "2025-12-29",
+    "fetchedAt": "2025-12-29T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 523.9159,
+    "eur": 579.3641,
+    "uvc": 2.5614,
+    "idi": 2.5614
+  },
+  {
+    "date": "2025-12-30",
+    "fetchedAt": "2025-12-30T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 525.066,
+    "eur": 580.6765,
+    "uvc": 2.567,
+    "idi": 2.567
+  },
+  {
+    "date": "2025-12-31",
+    "fetchedAt": "2025-12-31T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 526.071,
+    "eur": 581.8161,
+    "uvc": 2.5719,
+    "idi": 2.5719
+  },
+  {
+    "date": "2026-01-01",
+    "fetchedAt": "2026-01-01T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 526.9342,
+    "eur": 582.7861,
+    "uvc": 2.5762,
+    "idi": 2.5762
+  },
+  {
+    "date": "2026-01-02",
+    "fetchedAt": "2026-01-02T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 527.6707,
+    "eur": 583.6032,
+    "uvc": 2.5798,
+    "idi": 2.5798
+  },
+  {
+    "date": "2026-01-05",
+    "fetchedAt": "2026-01-05T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 528.3069,
+    "eur": 584.2966,
+    "uvc": 2.5829,
+    "idi": 2.5829
+  },
+  {
+    "date": "2026-01-06",
+    "fetchedAt": "2026-01-06T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 528.8784,
+    "eur": 584.9056,
+    "uvc": 2.5857,
+    "idi": 2.5857
+  },
+  {
+    "date": "2026-01-07",
+    "fetchedAt": "2026-01-07T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 529.4277,
+    "eur": 585.477,
+    "uvc": 2.5883,
+    "idi": 2.5883
+  },
+  {
+    "date": "2026-01-08",
+    "fetchedAt": "2026-01-08T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 530.0009,
+    "eur": 586.0622,
+    "uvc": 2.5911,
+    "idi": 2.5911
+  },
+  {
+    "date": "2026-01-09",
+    "fetchedAt": "2026-01-09T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 530.6449,
+    "eur": 586.7128,
+    "uvc": 2.5943,
+    "idi": 2.5943
+  },
+  {
+    "date": "2026-01-12",
+    "fetchedAt": "2026-01-12T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 531.4038,
+    "eur": 587.4776,
+    "uvc": 2.598,
+    "idi": 2.598
+  },
+  {
+    "date": "2026-01-13",
+    "fetchedAt": "2026-01-13T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 532.3156,
+    "eur": 588.3989,
+    "uvc": 2.6025,
+    "idi": 2.6025
+  },
+  {
+    "date": "2026-01-14",
+    "fetchedAt": "2026-01-14T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 533.41,
+    "eur": 589.5092,
+    "uvc": 2.6078,
+    "idi": 2.6078
+  },
+  {
+    "date": "2026-01-15",
+    "fetchedAt": "2026-01-15T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 534.7058,
+    "eur": 590.8295,
+    "uvc": 2.6141,
+    "idi": 2.6141
+  },
+  {
+    "date": "2026-01-16",
+    "fetchedAt": "2026-01-16T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 536.21,
+    "eur": 592.3673,
+    "uvc": 2.6215,
+    "idi": 2.6215
+  },
+  {
+    "date": "2026-01-19",
+    "fetchedAt": "2026-01-19T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 537.9166,
+    "eur": 594.1163,
+    "uvc": 2.6298,
+    "idi": 2.6298
+  },
+  {
+    "date": "2026-01-20",
+    "fetchedAt": "2026-01-20T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 539.8076,
+    "eur": 596.0561,
+    "uvc": 2.6391,
+    "idi": 2.6391
+  },
+  {
+    "date": "2026-01-21",
+    "fetchedAt": "2026-01-21T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 541.8533,
+    "eur": 598.1543,
+    "uvc": 2.6491,
+    "idi": 2.6491
+  },
+  {
+    "date": "2026-01-22",
+    "fetchedAt": "2026-01-22T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 544.0148,
+    "eur": 600.3678,
+    "uvc": 2.6597,
+    "idi": 2.6597
+  },
+  {
+    "date": "2026-01-23",
+    "fetchedAt": "2026-01-23T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 546.2462,
+    "eur": 602.6461,
+    "uvc": 2.6706,
+    "idi": 2.6706
+  },
+  {
+    "date": "2026-01-26",
+    "fetchedAt": "2026-01-26T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 548.4976,
+    "eur": 604.9342,
+    "uvc": 2.6816,
+    "idi": 2.6816
+  },
+  {
+    "date": "2026-01-27",
+    "fetchedAt": "2026-01-27T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 550.7186,
+    "eur": 607.1768,
+    "uvc": 2.6924,
+    "idi": 2.6924
+  },
+  {
+    "date": "2026-01-28",
+    "fetchedAt": "2026-01-28T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 552.8618,
+    "eur": 609.3218,
+    "uvc": 2.7029,
+    "idi": 2.7029
+  },
+  {
+    "date": "2026-01-29",
+    "fetchedAt": "2026-01-29T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 554.8858,
+    "eur": 611.3242,
+    "uvc": 2.7128,
+    "idi": 2.7128
+  },
+  {
+    "date": "2026-01-30",
+    "fetchedAt": "2026-01-30T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 556.7586,
+    "eur": 613.1489,
+    "uvc": 2.722,
+    "idi": 2.722
+  },
+  {
+    "date": "2026-02-02",
+    "fetchedAt": "2026-02-02T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 558.4594,
+    "eur": 614.7736,
+    "uvc": 2.7303,
+    "idi": 2.7303
+  },
+  {
+    "date": "2026-02-03",
+    "fetchedAt": "2026-02-03T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 559.98,
+    "eur": 616.1901,
+    "uvc": 2.7377,
+    "idi": 2.7377
+  },
+  {
+    "date": "2026-02-04",
+    "fetchedAt": "2026-02-04T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 561.3258,
+    "eur": 617.4046,
+    "uvc": 2.7443,
+    "idi": 2.7443
+  },
+  {
+    "date": "2026-02-05",
+    "fetchedAt": "2026-02-05T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 562.5145,
+    "eur": 618.4374,
+    "uvc": 2.7501,
+    "idi": 2.7501
+  },
+  {
+    "date": "2026-02-06",
+    "fetchedAt": "2026-02-06T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 563.5752,
+    "eur": 619.3212,
+    "uvc": 2.7553,
+    "idi": 2.7553
+  },
+  {
+    "date": "2026-02-09",
+    "fetchedAt": "2026-02-09T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 564.5456,
+    "eur": 620.0979,
+    "uvc": 2.76,
+    "idi": 2.76
+  },
+  {
+    "date": "2026-02-10",
+    "fetchedAt": "2026-02-10T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 565.4693,
+    "eur": 620.8161,
+    "uvc": 2.7645,
+    "idi": 2.7645
+  },
+  {
+    "date": "2026-02-11",
+    "fetchedAt": "2026-02-11T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 566.3923,
+    "eur": 621.5268,
+    "uvc": 2.7691,
+    "idi": 2.7691
+  },
+  {
+    "date": "2026-02-12",
+    "fetchedAt": "2026-02-12T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 567.3593,
+    "eur": 622.2795,
+    "uvc": 2.7738,
+    "idi": 2.7738
+  },
+  {
+    "date": "2026-02-13",
+    "fetchedAt": "2026-02-13T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 568.4105,
+    "eur": 623.1187,
+    "uvc": 2.7789,
+    "idi": 2.7789
+  },
+  {
+    "date": "2026-02-16",
+    "fetchedAt": "2026-02-16T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 569.5786,
+    "eur": 624.0806,
+    "uvc": 2.7846,
+    "idi": 2.7846
+  },
+  {
+    "date": "2026-02-17",
+    "fetchedAt": "2026-02-17T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 570.8859,
+    "eur": 625.19,
+    "uvc": 2.791,
+    "idi": 2.791
+  },
+  {
+    "date": "2026-02-18",
+    "fetchedAt": "2026-02-18T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 572.3431,
+    "eur": 626.4589,
+    "uvc": 2.7982,
+    "idi": 2.7982
+  },
+  {
+    "date": "2026-02-19",
+    "fetchedAt": "2026-02-19T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 573.9481,
+    "eur": 627.8853,
+    "uvc": 2.806,
+    "idi": 2.806
+  },
+  {
+    "date": "2026-02-20",
+    "fetchedAt": "2026-02-20T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 575.6863,
+    "eur": 629.4535,
+    "uvc": 2.8145,
+    "idi": 2.8145
+  },
+  {
+    "date": "2026-02-23",
+    "fetchedAt": "2026-02-23T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 577.5312,
+    "eur": 631.1349,
+    "uvc": 2.8235,
+    "idi": 2.8235
+  },
+  {
+    "date": "2026-02-24",
+    "fetchedAt": "2026-02-24T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 579.4465,
+    "eur": 632.8901,
+    "uvc": 2.8329,
+    "idi": 2.8329
+  },
+  {
+    "date": "2026-02-25",
+    "fetchedAt": "2026-02-25T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 581.3883,
+    "eur": 634.672,
+    "uvc": 2.8424,
+    "idi": 2.8424
+  },
+  {
+    "date": "2026-02-26",
+    "fetchedAt": "2026-02-26T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 583.3088,
+    "eur": 636.4285,
+    "uvc": 2.8518,
+    "idi": 2.8518
+  },
+  {
+    "date": "2026-02-27",
+    "fetchedAt": "2026-02-27T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 585.1592,
+    "eur": 638.1075,
+    "uvc": 2.8608,
+    "idi": 2.8608
+  },
+  {
+    "date": "2026-03-02",
+    "fetchedAt": "2026-03-02T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 586.8938,
+    "eur": 639.6596,
+    "uvc": 2.8693,
+    "idi": 2.8693
+  },
+  {
+    "date": "2026-03-03",
+    "fetchedAt": "2026-03-03T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 588.4735,
+    "eur": 641.0431,
+    "uvc": 2.877,
+    "idi": 2.877
+  },
+  {
+    "date": "2026-03-04",
+    "fetchedAt": "2026-03-04T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 589.8687,
+    "eur": 642.2266,
+    "uvc": 2.8838,
+    "idi": 2.8838
+  },
+  {
+    "date": "2026-03-05",
+    "fetchedAt": "2026-03-05T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 591.0619,
+    "eur": 643.192,
+    "uvc": 2.8897,
+    "idi": 2.8897
+  },
+  {
+    "date": "2026-03-06",
+    "fetchedAt": "2026-03-06T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 592.0493,
+    "eur": 643.9361,
+    "uvc": 2.8945,
+    "idi": 2.8945
+  },
+  {
+    "date": "2026-03-09",
+    "fetchedAt": "2026-03-09T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 592.8413,
+    "eur": 644.4713,
+    "uvc": 2.8984,
+    "idi": 2.8984
+  },
+  {
+    "date": "2026-03-10",
+    "fetchedAt": "2026-03-10T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 593.4623,
+    "eur": 644.8248,
+    "uvc": 2.9014,
+    "idi": 2.9014
+  },
+  {
+    "date": "2026-03-11",
+    "fetchedAt": "2026-03-11T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 593.9486,
+    "eur": 645.037,
+    "uvc": 2.9038,
+    "idi": 2.9038
+  },
+  {
+    "date": "2026-03-12",
+    "fetchedAt": "2026-03-12T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 594.3465,
+    "eur": 645.1588,
+    "uvc": 2.9057,
+    "idi": 2.9057
+  },
+  {
+    "date": "2026-03-13",
+    "fetchedAt": "2026-03-13T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 594.7087,
+    "eur": 645.2483,
+    "uvc": 2.9075,
+    "idi": 2.9075
+  },
+  {
+    "date": "2026-03-16",
+    "fetchedAt": "2026-03-16T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 595.091,
+    "eur": 645.3664,
+    "uvc": 2.9094,
+    "idi": 2.9094
+  },
+  {
+    "date": "2026-03-17",
+    "fetchedAt": "2026-03-17T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 595.5484,
+    "eur": 645.5734,
+    "uvc": 2.9116,
+    "idi": 2.9116
+  },
+  {
+    "date": "2026-03-18",
+    "fetchedAt": "2026-03-18T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 596.1313,
+    "eur": 645.9241,
+    "uvc": 2.9145,
+    "idi": 2.9145
+  },
+  {
+    "date": "2026-03-19",
+    "fetchedAt": "2026-03-19T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 596.8822,
+    "eur": 646.465,
+    "uvc": 2.9181,
+    "idi": 2.9181
+  },
+  {
+    "date": "2026-03-20",
+    "fetchedAt": "2026-03-20T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 597.833,
+    "eur": 647.231,
+    "uvc": 2.9228,
+    "idi": 2.9228
+  },
+  {
+    "date": "2026-03-23",
+    "fetchedAt": "2026-03-23T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 599.0029,
+    "eur": 648.2429,
+    "uvc": 2.9285,
+    "idi": 2.9285
+  },
+  {
+    "date": "2026-03-24",
+    "fetchedAt": "2026-03-24T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 600.3974,
+    "eur": 649.507,
+    "uvc": 2.9353,
+    "idi": 2.9353
+  },
+  {
+    "date": "2026-03-25",
+    "fetchedAt": "2026-03-25T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 602.0077,
+    "eur": 651.014,
+    "uvc": 2.9432,
+    "idi": 2.9432
+  },
+  {
+    "date": "2026-03-26",
+    "fetchedAt": "2026-03-26T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 603.8119,
+    "eur": 652.7404,
+    "uvc": 2.952,
+    "idi": 2.952
+  },
+  {
+    "date": "2026-03-27",
+    "fetchedAt": "2026-03-27T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 605.7762,
+    "eur": 654.6502,
+    "uvc": 2.9616,
+    "idi": 2.9616
+  },
+  {
+    "date": "2026-03-30",
+    "fetchedAt": "2026-03-30T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 607.8578,
+    "eur": 656.6971,
+    "uvc": 2.9718,
+    "idi": 2.9718
+  },
+  {
+    "date": "2026-03-31",
+    "fetchedAt": "2026-03-31T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 610.0074,
+    "eur": 658.8285,
+    "uvc": 2.9823,
+    "idi": 2.9823
+  },
+  {
+    "date": "2026-04-01",
+    "fetchedAt": "2026-04-01T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 612.1732,
+    "eur": 660.9886,
+    "uvc": 2.9929,
+    "idi": 2.9929
+  },
+  {
+    "date": "2026-04-02",
+    "fetchedAt": "2026-04-02T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 614.3042,
+    "eur": 663.123,
+    "uvc": 3.0033,
+    "idi": 3.0033
+  },
+  {
+    "date": "2026-04-03",
+    "fetchedAt": "2026-04-03T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 616.3545,
+    "eur": 665.1826,
+    "uvc": 3.0133,
+    "idi": 3.0133
+  },
+  {
+    "date": "2026-04-06",
+    "fetchedAt": "2026-04-06T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 618.2864,
+    "eur": 667.1271,
+    "uvc": 3.0228,
+    "idi": 3.0228
+  },
+  {
+    "date": "2026-04-07",
+    "fetchedAt": "2026-04-07T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 620.073,
+    "eur": 668.9281,
+    "uvc": 3.0315,
+    "idi": 3.0315
+  },
+  {
+    "date": "2026-04-08",
+    "fetchedAt": "2026-04-08T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 621.7008,
+    "eur": 670.5713,
+    "uvc": 3.0395,
+    "idi": 3.0395
+  },
+  {
+    "date": "2026-04-09",
+    "fetchedAt": "2026-04-09T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 623.1701,
+    "eur": 672.0574,
+    "uvc": 3.0466,
+    "idi": 3.0466
+  },
+  {
+    "date": "2026-04-10",
+    "fetchedAt": "2026-04-10T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 624.4953,
+    "eur": 673.4024,
+    "uvc": 3.0531,
+    "idi": 3.0531
+  },
+  {
+    "date": "2026-04-13",
+    "fetchedAt": "2026-04-13T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 625.7037,
+    "eur": 674.6359,
+    "uvc": 3.059,
+    "idi": 3.059
+  },
+  {
+    "date": "2026-04-14",
+    "fetchedAt": "2026-04-14T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 626.8331,
+    "eur": 675.799,
+    "uvc": 3.0646,
+    "idi": 3.0646
+  },
+  {
+    "date": "2026-04-15",
+    "fetchedAt": "2026-04-15T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 627.9291,
+    "eur": 676.9412,
+    "uvc": 3.0699,
+    "idi": 3.0699
+  },
+  {
+    "date": "2026-04-16",
+    "fetchedAt": "2026-04-16T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 629.0416,
+    "eur": 678.116,
+    "uvc": 3.0754,
+    "idi": 3.0754
+  },
+  {
+    "date": "2026-04-17",
+    "fetchedAt": "2026-04-17T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 630.2206,
+    "eur": 679.3778,
+    "uvc": 3.0811,
+    "idi": 3.0811
+  },
+  {
+    "date": "2026-04-20",
+    "fetchedAt": "2026-04-20T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 631.5125,
+    "eur": 680.7768,
+    "uvc": 3.0874,
+    "idi": 3.0874
+  },
+  {
+    "date": "2026-04-21",
+    "fetchedAt": "2026-04-21T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 632.9569,
+    "eur": 682.3553,
+    "uvc": 3.0945,
+    "idi": 3.0945
+  },
+  {
+    "date": "2026-04-22",
+    "fetchedAt": "2026-04-22T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 634.5826,
+    "eur": 684.145,
+    "uvc": 3.1024,
+    "idi": 3.1024
+  },
+  {
+    "date": "2026-04-23",
+    "fetchedAt": "2026-04-23T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 636.4063,
+    "eur": 686.1636,
+    "uvc": 3.1114,
+    "idi": 3.1114
+  },
+  {
+    "date": "2026-04-24",
+    "fetchedAt": "2026-04-24T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 638.4303,
+    "eur": 688.4138,
+    "uvc": 3.1213,
+    "idi": 3.1213
+  },
+  {
+    "date": "2026-04-27",
+    "fetchedAt": "2026-04-27T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 640.6425,
+    "eur": 690.8825,
+    "uvc": 3.1321,
+    "idi": 3.1321
+  },
+  {
+    "date": "2026-04-28",
+    "fetchedAt": "2026-04-28T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 643.0164,
+    "eur": 693.5414,
+    "uvc": 3.1437,
+    "idi": 3.1437
+  },
+  {
+    "date": "2026-04-29",
+    "fetchedAt": "2026-04-29T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 645.5131,
+    "eur": 696.3486,
+    "uvc": 3.1559,
+    "idi": 3.1559
+  },
+  {
+    "date": "2026-04-30",
+    "fetchedAt": "2026-04-30T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 648.0835,
+    "eur": 699.2511,
+    "uvc": 3.1684,
+    "idi": 3.1684
+  },
+  {
+    "date": "2026-05-01",
+    "fetchedAt": "2026-05-01T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 650.6713,
+    "eur": 702.1882,
+    "uvc": 3.1811,
+    "idi": 3.1811
+  },
+  {
+    "date": "2026-05-04",
+    "fetchedAt": "2026-05-04T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 653.2171,
+    "eur": 705.0955,
+    "uvc": 3.1935,
+    "idi": 3.1935
+  },
+  {
+    "date": "2026-05-05",
+    "fetchedAt": "2026-05-05T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 655.6622,
+    "eur": 707.9097,
+    "uvc": 3.2055,
+    "idi": 3.2055
+  },
+  {
+    "date": "2026-05-06",
+    "fetchedAt": "2026-05-06T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 657.9528,
+    "eur": 710.5725,
+    "uvc": 3.2167,
+    "idi": 3.2167
+  },
+  {
+    "date": "2026-05-07",
+    "fetchedAt": "2026-05-07T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 660.0442,
+    "eur": 713.0351,
+    "uvc": 3.2269,
+    "idi": 3.2269
+  },
+  {
+    "date": "2026-05-08",
+    "fetchedAt": "2026-05-08T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 661.9035,
+    "eur": 715.2618,
+    "uvc": 3.236,
+    "idi": 3.236
+  },
+  {
+    "date": "2026-05-11",
+    "fetchedAt": "2026-05-11T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 663.5128,
+    "eur": 717.2325,
+    "uvc": 3.2439,
+    "idi": 3.2439
+  },
+  {
+    "date": "2026-05-12",
+    "fetchedAt": "2026-05-12T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 664.8699,
+    "eur": 718.9444,
+    "uvc": 3.2505,
+    "idi": 3.2505
+  },
+  {
+    "date": "2026-05-13",
+    "fetchedAt": "2026-05-13T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 665.9891,
+    "eur": 720.4122,
+    "uvc": 3.256,
+    "idi": 3.256
+  },
+  {
+    "date": "2026-05-14",
+    "fetchedAt": "2026-05-14T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 666.8996,
+    "eur": 721.667,
+    "uvc": 3.2604,
+    "idi": 3.2604
+  },
+  {
+    "date": "2026-05-15",
+    "fetchedAt": "2026-05-15T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 667.6439,
+    "eur": 722.7541,
+    "uvc": 3.2641,
+    "idi": 3.2641
+  },
+  {
+    "date": "2026-05-18",
+    "fetchedAt": "2026-05-18T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 668.2746,
+    "eur": 723.7297,
+    "uvc": 3.2672,
+    "idi": 3.2672
+  },
+  {
+    "date": "2026-05-19",
+    "fetchedAt": "2026-05-19T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 668.8502,
+    "eur": 724.6567,
+    "uvc": 3.27,
+    "idi": 3.27
+  },
+  {
+    "date": "2026-05-20",
+    "fetchedAt": "2026-05-20T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 669.4316,
+    "eur": 725.6004,
+    "uvc": 3.2728,
+    "idi": 3.2728
+  },
+  {
+    "date": "2026-05-21",
+    "fetchedAt": "2026-05-21T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 670.077,
+    "eur": 726.6235,
+    "uvc": 3.276,
+    "idi": 3.276
+  },
+  {
+    "date": "2026-05-22",
+    "fetchedAt": "2026-05-22T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 670.8386,
+    "eur": 727.7821,
+    "uvc": 3.2797,
+    "idi": 3.2797
+  },
+  {
+    "date": "2026-05-25",
+    "fetchedAt": "2026-05-25T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 671.7587,
+    "eur": 729.1218,
+    "uvc": 3.2842,
+    "idi": 3.2842
+  },
+  {
+    "date": "2026-05-26",
+    "fetchedAt": "2026-05-26T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 672.8669,
+    "eur": 730.6745,
+    "uvc": 3.2896,
+    "idi": 3.2896
+  },
+  {
+    "date": "2026-05-27",
+    "fetchedAt": "2026-05-27T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 674.1784,
+    "eur": 732.4562,
+    "uvc": 3.296,
+    "idi": 3.296
+  },
+  {
+    "date": "2026-05-28",
+    "fetchedAt": "2026-05-28T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 675.693,
+    "eur": 734.4667,
+    "uvc": 3.3034,
+    "idi": 3.3034
+  },
+  {
+    "date": "2026-05-29",
+    "fetchedAt": "2026-05-29T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 677.3956,
+    "eur": 736.6892,
+    "uvc": 3.3118,
+    "idi": 3.3118
+  },
+  {
+    "date": "2026-06-01",
+    "fetchedAt": "2026-06-01T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 679.2572,
+    "eur": 739.0918,
+    "uvc": 3.3209,
+    "idi": 3.3209
+  },
+  {
+    "date": "2026-06-02",
+    "fetchedAt": "2026-06-02T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 681.2374,
+    "eur": 741.6301,
+    "uvc": 3.3305,
+    "idi": 3.3305
+  },
+  {
+    "date": "2026-06-03",
+    "fetchedAt": "2026-06-03T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 683.2871,
+    "eur": 744.2505,
+    "uvc": 3.3406,
+    "idi": 3.3406
+  },
+  {
+    "date": "2026-06-04",
+    "fetchedAt": "2026-06-04T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 685.3529,
+    "eur": 746.8939,
+    "uvc": 3.3507,
+    "idi": 3.3507
+  },
+  {
+    "date": "2026-06-05",
+    "fetchedAt": "2026-06-05T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 687.3806,
+    "eur": 749.5008,
+    "uvc": 3.3606,
+    "idi": 3.3606
+  },
+  {
+    "date": "2026-06-08",
+    "fetchedAt": "2026-06-08T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 689.3197,
+    "eur": 752.0154,
+    "uvc": 3.37,
+    "idi": 3.37
+  },
+  {
+    "date": "2026-06-09",
+    "fetchedAt": "2026-06-09T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 691.1273,
+    "eur": 754.39,
+    "uvc": 3.3789,
+    "idi": 3.3789
+  },
+  {
+    "date": "2026-06-10",
+    "fetchedAt": "2026-06-10T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 692.7719,
+    "eur": 756.5891,
+    "uvc": 3.3869,
+    "idi": 3.3869
+  },
+  {
+    "date": "2026-06-11",
+    "fetchedAt": "2026-06-11T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 694.2355,
+    "eur": 758.5924,
+    "uvc": 3.3941,
+    "idi": 3.3941
+  },
+  {
+    "date": "2026-06-12",
+    "fetchedAt": "2026-06-12T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 695.5159,
+    "eur": 760.3962,
+    "uvc": 3.4003,
+    "idi": 3.4003
+  },
+  {
+    "date": "2026-06-15",
+    "fetchedAt": "2026-06-15T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 696.6267,
+    "eur": 762.0143,
+    "uvc": 3.4058,
+    "idi": 3.4058
+  },
+  {
+    "date": "2026-06-16",
+    "fetchedAt": "2026-06-16T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 697.5964,
+    "eur": 763.4771,
+    "uvc": 3.4105,
+    "idi": 3.4105
+  },
+  {
+    "date": "2026-06-17",
+    "fetchedAt": "2026-06-17T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 698.4672,
+    "eur": 764.8297,
+    "uvc": 3.4148,
+    "idi": 3.4148
+  },
+  {
+    "date": "2026-06-18",
+    "fetchedAt": "2026-06-18T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 699.291,
+    "eur": 766.1283,
+    "uvc": 3.4188,
+    "idi": 3.4188
+  },
+  {
+    "date": "2026-06-19",
+    "fetchedAt": "2026-06-19T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 700.1267,
+    "eur": 767.4364,
+    "uvc": 3.4229,
+    "idi": 3.4229
+  },
+  {
+    "date": "2026-06-22",
+    "fetchedAt": "2026-06-22T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 701.0351,
+    "eur": 768.8201,
+    "uvc": 3.4273,
+    "idi": 3.4273
+  },
+  {
+    "date": "2026-06-23",
+    "fetchedAt": "2026-06-23T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 702.0751,
+    "eur": 770.3436,
+    "uvc": 3.4324,
+    "idi": 3.4324
+  },
+  {
+    "date": "2026-06-24",
+    "fetchedAt": "2026-06-24T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 703.2992,
+    "eur": 772.0639,
+    "uvc": 3.4384,
+    "idi": 3.4384
+  },
+  {
+    "date": "2026-06-25",
+    "fetchedAt": "2026-06-25T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 704.7498,
+    "eur": 774.0272,
+    "uvc": 3.4455,
+    "idi": 3.4455
+  },
+  {
+    "date": "2026-06-26",
+    "fetchedAt": "2026-06-26T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 706.4562,
+    "eur": 776.2653,
+    "uvc": 3.4538,
+    "idi": 3.4538
+  },
+  {
+    "date": "2026-06-29",
+    "fetchedAt": "2026-06-29T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 708.4321,
+    "eur": 778.7931,
+    "uvc": 3.4635,
+    "idi": 3.4635
+  },
+  {
+    "date": "2026-06-30",
+    "fetchedAt": "2026-06-30T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 710.6749,
+    "eur": 781.6075,
+    "uvc": 3.4745,
+    "idi": 3.4745
+  },
+  {
+    "date": "2026-07-01",
+    "fetchedAt": "2026-07-01T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 713.1653,
+    "eur": 784.6868,
+    "uvc": 3.4866,
+    "idi": 3.4866
+  },
+  {
+    "date": "2026-07-02",
+    "fetchedAt": "2026-07-02T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 715.8686,
+    "eur": 787.9924,
+    "uvc": 3.4998,
+    "idi": 3.4998
+  },
+  {
+    "date": "2026-07-03",
+    "fetchedAt": "2026-07-03T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 718.7363,
+    "eur": 791.4708,
+    "uvc": 3.5139,
+    "idi": 3.5139
+  },
+  {
+    "date": "2026-07-06",
+    "fetchedAt": "2026-07-06T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 721.7098,
+    "eur": 795.0568,
+    "uvc": 3.5284,
+    "idi": 3.5284
+  },
+  {
+    "date": "2026-07-07",
+    "fetchedAt": "2026-07-07T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 724.7239,
+    "eur": 798.678,
+    "uvc": 3.5431,
+    "idi": 3.5431
+  },
+  {
+    "date": "2026-07-08",
+    "fetchedAt": "2026-07-08T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 727.7111,
+    "eur": 802.2593,
+    "uvc": 3.5577,
+    "idi": 3.5577
+  },
+  {
+    "date": "2026-07-09",
+    "fetchedAt": "2026-07-09T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 730.6062,
+    "eur": 805.7281,
+    "uvc": 3.5719,
+    "idi": 3.5719
+  },
+  {
+    "date": "2026-07-10",
+    "fetchedAt": "2026-07-10T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 733.3509,
+    "eur": 809.0194,
+    "uvc": 3.5853,
+    "idi": 3.5853
+  },
+  {
+    "date": "2026-07-13",
+    "fetchedAt": "2026-07-13T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 735.8977,
+    "eur": 812.0801,
+    "uvc": 3.5978,
+    "idi": 3.5978
+  },
+  {
+    "date": "2026-07-14",
+    "fetchedAt": "2026-07-14T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 738.2135,
+    "eur": 814.8728,
+    "uvc": 3.6091,
+    "idi": 3.6091
+  },
+  {
+    "date": "2026-07-15",
+    "fetchedAt": "2026-07-15T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 740.2817,
+    "eur": 817.3783,
+    "uvc": 3.6192,
+    "idi": 3.6192
+  },
+  {
+    "date": "2026-07-16",
+    "fetchedAt": "2026-07-16T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 742.1032,
+    "eur": 819.5969,
+    "uvc": 3.6281,
+    "idi": 3.6281
+  },
+  {
+    "date": "2026-07-17",
+    "fetchedAt": "2026-07-17T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 743.6962,
+    "eur": 821.5482,
+    "uvc": 3.6359,
+    "idi": 3.6359
+  },
+  {
+    "date": "2026-07-20",
+    "fetchedAt": "2026-07-20T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 745.0948,
+    "eur": 823.269,
+    "uvc": 3.6427,
+    "idi": 3.6427
+  },
+  {
+    "date": "2026-07-21",
+    "fetchedAt": "2026-07-21T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 746.346,
+    "eur": 824.8108,
+    "uvc": 3.6488,
+    "idi": 3.6488
+  },
+  {
+    "date": "2026-07-22",
+    "fetchedAt": "2026-07-22T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 747.5059,
+    "eur": 826.2353,
+    "uvc": 3.6545,
+    "idi": 3.6545
+  },
+  {
+    "date": "2026-07-23",
+    "fetchedAt": "2026-07-23T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 748.6358,
+    "eur": 827.6096,
+    "uvc": 3.66,
+    "idi": 3.66
+  },
+  {
+    "date": "2026-07-24",
+    "fetchedAt": "2026-07-24T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 749.7968,
+    "eur": 829.0013,
+    "uvc": 3.6657,
+    "idi": 3.6657
+  },
+  {
+    "date": "2026-07-27",
+    "fetchedAt": "2026-07-27T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 751.0459,
+    "eur": 830.4728,
+    "uvc": 3.6718,
+    "idi": 3.6718
+  },
+  {
+    "date": "2026-07-28",
+    "fetchedAt": "2026-07-28T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 752.4312,
+    "eur": 832.0774,
+    "uvc": 3.6786,
+    "idi": 3.6786
+  },
+  {
+    "date": "2026-07-29",
+    "fetchedAt": "2026-07-29T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 753.9886,
+    "eur": 833.8544,
+    "uvc": 3.6862,
+    "idi": 3.6862
+  },
+  {
+    "date": "2026-07-30",
+    "fetchedAt": "2026-07-30T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 755.7391,
+    "eur": 835.8269,
+    "uvc": 3.6948,
+    "idi": 3.6948
+  },
+  {
+    "date": "2026-07-31",
+    "fetchedAt": "2026-07-31T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 757.6872,
+    "eur": 837.9998,
+    "uvc": 3.7043,
+    "idi": 3.7043
+  },
+  {
+    "date": "2026-08-03",
+    "fetchedAt": "2026-08-03T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 759.8205,
+    "eur": 840.3591,
+    "uvc": 3.7147,
+    "idi": 3.7147
+  },
+  {
+    "date": "2026-08-04",
+    "fetchedAt": "2026-08-04T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 762.1104,
+    "eur": 842.8732,
+    "uvc": 3.7259,
+    "idi": 3.7259
+  },
+  {
+    "date": "2026-08-05",
+    "fetchedAt": "2026-08-05T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 764.5146,
+    "eur": 845.495,
+    "uvc": 3.7377,
+    "idi": 3.7377
+  },
+  {
+    "date": "2026-08-06",
+    "fetchedAt": "2026-08-06T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 766.9795,
+    "eur": 848.1651,
+    "uvc": 3.7497,
+    "idi": 3.7497
+  },
+  {
+    "date": "2026-08-07",
+    "fetchedAt": "2026-08-07T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 769.4443,
+    "eur": 850.8162,
+    "uvc": 3.7618,
+    "idi": 3.7618
+  },
+  {
+    "date": "2026-08-10",
+    "fetchedAt": "2026-08-10T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 771.8456,
+    "eur": 853.3783,
+    "uvc": 3.7735,
+    "idi": 3.7735
+  },
+  {
+    "date": "2026-08-11",
+    "fetchedAt": "2026-08-11T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 774.1224,
+    "eur": 855.7837,
+    "uvc": 3.7846,
+    "idi": 3.7846
+  },
+  {
+    "date": "2026-08-12",
+    "fetchedAt": "2026-08-12T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 776.2201,
+    "eur": 857.9725,
+    "uvc": 3.7949,
+    "idi": 3.7949
+  },
+  {
+    "date": "2026-08-13",
+    "fetchedAt": "2026-08-13T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 778.0959,
+    "eur": 859.8973,
+    "uvc": 3.8041,
+    "idi": 3.8041
+  },
+  {
+    "date": "2026-08-14",
+    "fetchedAt": "2026-08-14T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 779.7215,
+    "eur": 861.5271,
+    "uvc": 3.812,
+    "idi": 3.812
+  },
+  {
+    "date": "2026-08-17",
+    "fetchedAt": "2026-08-17T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 781.0859,
+    "eur": 862.8502,
+    "uvc": 3.8187,
+    "idi": 3.8187
+  },
+  {
+    "date": "2026-08-18",
+    "fetchedAt": "2026-08-18T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 782.1968,
+    "eur": 863.8754,
+    "uvc": 3.8241,
+    "idi": 3.8241
+  },
+  {
+    "date": "2026-08-19",
+    "fetchedAt": "2026-08-19T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 783.0802,
+    "eur": 864.6321,
+    "uvc": 3.8284,
+    "idi": 3.8284
+  },
+  {
+    "date": "2026-08-20",
+    "fetchedAt": "2026-08-20T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 783.7792,
+    "eur": 865.168,
+    "uvc": 3.8319,
+    "idi": 3.8319
+  },
+  {
+    "date": "2026-08-21",
+    "fetchedAt": "2026-08-21T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 784.3504,
+    "eur": 865.5465,
+    "uvc": 3.8346,
+    "idi": 3.8346
+  },
+  {
+    "date": "2026-08-24",
+    "fetchedAt": "2026-08-24T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 784.861,
+    "eur": 865.8421,
+    "uvc": 3.8371,
+    "idi": 3.8371
+  },
+  {
+    "date": "2026-08-25",
+    "fetchedAt": "2026-08-25T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 785.3835,
+    "eur": 866.1351,
+    "uvc": 3.8397,
+    "idi": 3.8397
+  },
+  {
+    "date": "2026-08-26",
+    "fetchedAt": "2026-08-26T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 785.9909,
+    "eur": 866.5066,
+    "uvc": 3.8427,
+    "idi": 3.8427
+  },
+  {
+    "date": "2026-08-27",
+    "fetchedAt": "2026-08-27T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 786.752,
+    "eur": 867.0328,
+    "uvc": 3.8464,
+    "idi": 3.8464
+  },
+  {
+    "date": "2026-08-28",
+    "fetchedAt": "2026-08-28T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 787.7264,
+    "eur": 867.7796,
+    "uvc": 3.8512,
+    "idi": 3.8512
+  },
+  {
+    "date": "2026-08-31",
+    "fetchedAt": "2026-08-31T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 788.9608,
+    "eur": 868.7988,
+    "uvc": 3.8572,
+    "idi": 3.8572
+  },
+  {
+    "date": "2026-09-01",
+    "fetchedAt": "2026-09-01T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 790.486,
+    "eur": 870.1244,
+    "uvc": 3.8646,
+    "idi": 3.8646
+  },
+  {
+    "date": "2026-09-02",
+    "fetchedAt": "2026-09-02T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 792.3148,
+    "eur": 871.7706,
+    "uvc": 3.8736,
+    "idi": 3.8736
+  },
+  {
+    "date": "2026-09-03",
+    "fetchedAt": "2026-09-03T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 794.4413,
+    "eur": 873.7312,
+    "uvc": 3.884,
+    "idi": 3.884
+  },
+  {
+    "date": "2026-09-04",
+    "fetchedAt": "2026-09-04T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 796.8416,
+    "eur": 875.9799,
+    "uvc": 3.8957,
+    "idi": 3.8957
+  },
+  {
+    "date": "2026-09-07",
+    "fetchedAt": "2026-09-07T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 799.4751,
+    "eur": 878.4724,
+    "uvc": 3.9086,
+    "idi": 3.9086
+  },
+  {
+    "date": "2026-09-08",
+    "fetchedAt": "2026-09-08T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 802.288,
+    "eur": 881.1497,
+    "uvc": 3.9223,
+    "idi": 3.9223
+  },
+  {
+    "date": "2026-09-09",
+    "fetchedAt": "2026-09-09T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 805.2162,
+    "eur": 883.9419,
+    "uvc": 3.9367,
+    "idi": 3.9367
+  },
+  {
+    "date": "2026-09-10",
+    "fetchedAt": "2026-09-10T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 808.1907,
+    "eur": 886.7738,
+    "uvc": 3.9512,
+    "idi": 3.9512
+  },
+  {
+    "date": "2026-09-11",
+    "fetchedAt": "2026-09-11T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 811.1418,
+    "eur": 889.5694,
+    "uvc": 3.9656,
+    "idi": 3.9656
+  },
+  {
+    "date": "2026-09-14",
+    "fetchedAt": "2026-09-14T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 814.0046,
+    "eur": 892.2584,
+    "uvc": 3.9796,
+    "idi": 3.9796
+  },
+  {
+    "date": "2026-09-15",
+    "fetchedAt": "2026-09-15T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 816.7234,
+    "eur": 894.7805,
+    "uvc": 3.9929,
+    "idi": 3.9929
+  },
+  {
+    "date": "2026-09-16",
+    "fetchedAt": "2026-09-16T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 819.2559,
+    "eur": 897.0906,
+    "uvc": 4.0053,
+    "idi": 4.0053
+  },
+  {
+    "date": "2026-09-17",
+    "fetchedAt": "2026-09-17T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 821.5764,
+    "eur": 899.1615,
+    "uvc": 4.0166,
+    "idi": 4.0166
+  },
+  {
+    "date": "2026-09-18",
+    "fetchedAt": "2026-09-18T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 823.6774,
+    "eur": 900.9862,
+    "uvc": 4.0269,
+    "idi": 4.0269
+  },
+  {
+    "date": "2026-09-21",
+    "fetchedAt": "2026-09-21T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 825.5705,
+    "eur": 902.5784,
+    "uvc": 4.0362,
+    "idi": 4.0362
+  },
+  {
+    "date": "2026-09-22",
+    "fetchedAt": "2026-09-22T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 827.2847,
+    "eur": 903.9712,
+    "uvc": 4.0446,
+    "idi": 4.0446
+  },
+  {
+    "date": "2026-09-23",
+    "fetchedAt": "2026-09-23T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 828.8648,
+    "eur": 905.2144,
+    "uvc": 4.0523,
+    "idi": 4.0523
+  },
+  {
+    "date": "2026-09-24",
+    "fetchedAt": "2026-09-24T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 830.3671,
+    "eur": 906.3709,
+    "uvc": 4.0596,
+    "idi": 4.0596
+  },
+  {
+    "date": "2026-09-25",
+    "fetchedAt": "2026-09-25T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 831.8556,
+    "eur": 907.5111,
+    "uvc": 4.0669,
+    "idi": 4.0669
+  },
+  {
+    "date": "2026-09-28",
+    "fetchedAt": "2026-09-28T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 833.3965,
+    "eur": 908.7083,
+    "uvc": 4.0744,
+    "idi": 4.0744
+  },
+  {
+    "date": "2026-09-29",
+    "fetchedAt": "2026-09-29T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 835.0533,
+    "eur": 910.0324,
+    "uvc": 4.0825,
+    "idi": 4.0825
+  },
+  {
+    "date": "2026-09-30",
+    "fetchedAt": "2026-09-30T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 836.8819,
+    "eur": 911.5448,
+    "uvc": 4.0915,
+    "idi": 4.0915
+  },
+  {
+    "date": "2026-10-01",
+    "fetchedAt": "2026-10-01T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 838.9258,
+    "eur": 913.2937,
+    "uvc": 4.1015,
+    "idi": 4.1015
+  },
+  {
+    "date": "2026-10-02",
+    "fetchedAt": "2026-10-02T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 841.2134,
+    "eur": 915.3102,
+    "uvc": 4.1126,
+    "idi": 4.1126
+  },
+  {
+    "date": "2026-10-05",
+    "fetchedAt": "2026-10-05T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 843.7547,
+    "eur": 917.6058,
+    "uvc": 4.1251,
+    "idi": 4.1251
+  },
+  {
+    "date": "2026-10-06",
+    "fetchedAt": "2026-10-06T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 846.5409,
+    "eur": 920.1713,
+    "uvc": 4.1387,
+    "idi": 4.1387
+  },
+  {
+    "date": "2026-10-07",
+    "fetchedAt": "2026-10-07T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 849.5441,
+    "eur": 922.977,
+    "uvc": 4.1534,
+    "idi": 4.1534
+  },
+  {
+    "date": "2026-10-08",
+    "fetchedAt": "2026-10-08T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 852.719,
+    "eur": 925.9741,
+    "uvc": 4.1689,
+    "idi": 4.1689
+  },
+  {
+    "date": "2026-10-09",
+    "fetchedAt": "2026-10-09T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 856.0058,
+    "eur": 929.0983,
+    "uvc": 4.185,
+    "idi": 4.185
+  },
+  {
+    "date": "2026-10-12",
+    "fetchedAt": "2026-10-12T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 859.3338,
+    "eur": 932.2737,
+    "uvc": 4.2012,
+    "idi": 4.2012
+  },
+  {
+    "date": "2026-10-13",
+    "fetchedAt": "2026-10-13T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 862.6262,
+    "eur": 935.4178,
+    "uvc": 4.2173,
+    "idi": 4.2173
+  },
+  {
+    "date": "2026-10-14",
+    "fetchedAt": "2026-10-14T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 865.8057,
+    "eur": 938.4477,
+    "uvc": 4.2329,
+    "idi": 4.2329
+  },
+  {
+    "date": "2026-10-15",
+    "fetchedAt": "2026-10-15T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 868.7996,
+    "eur": 941.2856,
+    "uvc": 4.2475,
+    "idi": 4.2475
+  },
+  {
+    "date": "2026-10-16",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 880.1159,
+    "eur": 943.8649,
+    "uvc": 4.30284048,
+    "idi": 4.30284048
+  },
+  {
+    "date": "2026-10-19",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 881.0664,
+    "eur": 946.135,
+    "uvc": 4.30748742,
+    "idi": 4.30748742
+  },
+  {
+    "date": "2026-10-20",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 881.8769,
+    "eur": 948.065,
+    "uvc": 4.31144992,
+    "idi": 4.31144992
+  },
+  {
+    "date": "2026-10-21",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 883.3963,
+    "eur": 949.6466,
+    "uvc": 4.31887818,
+    "idi": 4.31887818
+  },
+  {
+    "date": "2026-10-22",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 884.7496,
+    "eur": 950.8947,
+    "uvc": 4.32549439,
+    "idi": 4.32549439
+  },
+  {
+    "date": "2026-10-23",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 886.2271,
+    "eur": 951.8466,
+    "uvc": 4.33271781,
+    "idi": 4.33271781
+  },
+  {
+    "date": "2026-10-26",
+    "fetchedAt": "2026-10-26T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 881.5012,
+    "eur": 952.5594,
+    "uvc": 4.3096,
+    "idi": 4.3096
+  },
+  {
+    "date": "2026-10-27",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 887.302,
+    "eur": 953.1057,
+    "uvc": 4.33797294,
+    "idi": 4.33797294
+  },
+  {
+    "date": "2026-10-28",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 888.1183,
+    "eur": 953.569,
+    "uvc": 4.34196379,
+    "idi": 4.34196379
+  },
+  {
+    "date": "2026-10-29",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 888.8909,
+    "eur": 954.0374,
+    "uvc": 4.34574099,
+    "idi": 4.34574099
+  },
+  {
+    "date": "2026-10-30",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 889.2553,
+    "eur": 954.5975,
+    "uvc": 4.34752253,
+    "idi": 4.34752253
+  },
+  {
+    "date": "2026-11-02",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 889.5754,
+    "eur": 955.329,
+    "uvc": 4.34908748,
+    "idi": 4.34908748
+  },
+  {
+    "date": "2026-11-03",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 891.1054,
+    "eur": 956.2986,
+    "uvc": 4.35656757,
+    "idi": 4.35656757
+  },
+  {
+    "date": "2026-11-04",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 893.2173,
+    "eur": 957.5563,
+    "uvc": 4.36689254,
+    "idi": 4.36689254
+  },
+  {
+    "date": "2026-11-05",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 894.8876,
+    "eur": 959.1321,
+    "uvc": 4.37505855,
+    "idi": 4.37505855
+  },
+  {
+    "date": "2026-11-06",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 896.1225,
+    "eur": 961.0341,
+    "uvc": 4.38109591,
+    "idi": 4.38109591
+  },
+  {
+    "date": "2026-11-09",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 897.5383,
+    "eur": 963.2489,
+    "uvc": 4.38801768,
+    "idi": 4.38801768
+  },
+  {
+    "date": "2026-11-10",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 899.2705,
+    "eur": 965.7422,
+    "uvc": 4.39648631,
+    "idi": 4.39648631
+  },
+  {
+    "date": "2026-11-11",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 901.6175,
+    "eur": 968.4619,
+    "uvc": 4.40796067,
+    "idi": 4.40796067
+  },
+  {
+    "date": "2026-11-12",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 904.4485,
+    "eur": 971.3423,
+    "uvc": 4.42180128,
+    "idi": 4.42180128
+  },
+  {
+    "date": "2026-11-13",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 911.6243,
+    "eur": 974.3087,
+    "uvc": 4.45688339,
+    "idi": 4.45688339
+  },
+  {
+    "date": "2026-11-16",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 914.0218,
+    "eur": 977.2832,
+    "uvc": 4.46860465,
+    "idi": 4.46860465
+  },
+  {
+    "date": "2026-11-17",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 915.7476,
+    "eur": 980.1911,
+    "uvc": 4.47704199,
+    "idi": 4.47704199
+  },
+  {
+    "date": "2026-11-18",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 916.6477,
+    "eur": 982.9662,
+    "uvc": 4.48144253,
+    "idi": 4.48144253
+  },
+  {
+    "date": "2026-11-19",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 917.7751,
+    "eur": 985.5562,
+    "uvc": 4.48695433,
+    "idi": 4.48695433
+  },
+  {
+    "date": "2026-11-20",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 918.7662,
+    "eur": 987.9272,
+    "uvc": 4.49179977,
+    "idi": 4.49179977
+  },
+  {
+    "date": "2026-11-23",
+    "fetchedAt": "2026-11-23T13:05:00.000Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo",
+      "uvc": "respaldo",
+      "idi": "respaldo"
+    },
+    "usd": 918.16,
+    "eur": 990.0663,
+    "uvc": 4.4888,
+    "idi": 4.4888
+  },
+  {
+    "date": "2026-11-24",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 919.8227,
+    "eur": 1007.12,
+    "uvc": 4.49696494,
+    "idi": 4.49696494
+  },
+  {
+    "date": "2026-11-25",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 922.5637,
+    "eur": 1012.2184,
+    "uvc": 4.51036555,
+    "idi": 4.51036555
+  },
+  {
+    "date": "2026-11-26",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 924.3534,
+    "eur": 1013.65,
+    "uvc": 4.5191153,
+    "idi": 4.5191153
+  },
+  {
+    "date": "2026-11-27",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 926.3592,
+    "eur": 1014.95,
+    "uvc": 4.52892155,
+    "idi": 4.52892155
+  },
+  {
+    "date": "2026-11-30",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "respaldo",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 928.5454,
+    "eur": 1016.30222575,
+    "uvc": 4.53960976,
+    "idi": 4.53960976
+  },
+  {
+    "date": "2026-12-01",
+    "fetchedAt": "2026-11-30T23:45:02.586Z",
+    "bcvError": null,
+    "stale": [],
+    "sources": {
+      "usd": "bcv",
+      "eur": "bcv",
+      "uvc": "bcv",
+      "idi": "bcv"
+    },
+    "usd": 930.0032,
+    "eur": 1012.5130839,
+    "uvc": 4.53960976,
+    "idi": 4.53960976
+  }
+]
