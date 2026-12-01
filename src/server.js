@@ -75,4 +75,5 @@ if (require.main === module) {
   app.listen(PORT, () => console.log(`Monitor BCV Pro en http://localhost:${PORT}`));
 }
 
-module.exports = { app };
+app.app = app;
+module.exports = app;

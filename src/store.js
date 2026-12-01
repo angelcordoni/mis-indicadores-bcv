@@ -2,7 +2,8 @@
 /**
  * Histórico (un registro por fecha valor).
  *  - En tu PC: archivo data/history.json.
- *  - En Vercel: Vercel Blob (se activa solo si existe BLOB_READ_WRITE_TOKEN).
+ *  - En Vercel con Blob: Vercel Blob (si existe BLOB_READ_WRITE_TOKEN).
+ *  - En Vercel sin Blob: lee la base inicial de data/history.json y guarda cambios en /tmp + memoria.
  */
 const fs = require('fs');
 const path = require('path');
@@ -10,7 +11,10 @@ const path = require('path');
 const KEYS = ['usd', 'eur', 'uvc', 'idi'];
 const BLOB_PATH = 'bcv/history.json';
 const useBlob = () => !!process.env.BLOB_READ_WRITE_TOKEN;
-const fileName = () => process.env.HISTORY_FILE || path.join(__dirname, '..', 'data', 'history.json');
+const repoFileName = () => process.env.HISTORY_FILE || path.join(__dirname, '..', 'data', 'history.json');
+const writableFileName = () => (process.env.VERCEL && !process.env.HISTORY_FILE)
+  ? path.join('/tmp', 'bcv-history.json')
+  : repoFileName();
 const access = () => process.env.BLOB_ACCESS || 'private';
 
 let memo = null; // caché en memoria por instancia
@@ -30,12 +34,19 @@ async function load() {
       throw e;
     }
   }
-  try {
-    const rows = JSON.parse(fs.readFileSync(fileName(), 'utf8'));
-    return Array.isArray(rows) ? rows : [];
-  } catch {
-    return [];
+  const candidates = [writableFileName(), repoFileName()];
+  for (const f of candidates) {
+    try {
+      const rows = JSON.parse(fs.readFileSync(f, 'utf8'));
+      if (Array.isArray(rows)) {
+        memo = rows;
+        return rows;
+      }
+    } catch {
+      // intenta el siguiente archivo
+    }
   }
+  return Array.isArray(memo) ? memo : [];
 }
 
 async function save(rows) {
@@ -47,7 +58,7 @@ async function save(rows) {
     });
     return;
   }
-  const f = fileName();
+  const f = writableFileName();
   fs.mkdirSync(path.dirname(f), { recursive: true });
   fs.writeFileSync(f + '.tmp', JSON.stringify(rows, null, 2));
   fs.renameSync(f + '.tmp', f);
