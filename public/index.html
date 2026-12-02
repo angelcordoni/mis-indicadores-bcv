@@ -75,7 +75,7 @@
   }
   .wrap { max-width: 1280px; margin: 0 auto; padding: 24px 18px 56px; }
 
-  /* Header */
+  /* Encabezado */
   header {
     display: flex;
     flex-wrap: wrap;
@@ -153,7 +153,7 @@
   .banner.demo { border-color: rgba(99, 102, 241, .35); }
   .banner.info { border-color: var(--border-strong); }
 
-  /* 4 KPI Cards */
+  /* 4 Tarjetas KPI */
   .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
   .card {
     background: var(--surface-1);
@@ -204,7 +204,7 @@
   .copy-btn:hover { color: var(--text-primary); border-color: var(--border-strong); }
   .copy-btn.copied { color: var(--good); border-color: var(--good-border); background: var(--good-bg); }
 
-  /* Interactive Tools Grid */
+  /* Cuadrícula de herramientas interactivas */
   .tools-grid { display: grid; grid-template-columns: 1.65fr 1fr; gap: 14px; margin-bottom: 18px; align-items: stretch; }
   .card-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
   .card h2 { font-size: 15px; font-weight: 700; margin: 0; letter-spacing: -.01em; }
@@ -221,7 +221,7 @@
   .chart-stats strong { font-family: "JetBrains Mono", monospace; color: var(--text-primary); margin-left: 4px; }
   .chart-box { position: relative; height: 310px; }
 
-  /* Multi-currency Calculator */
+  /* Calculadora multi-moneda */
   .calc-card { display: flex; flex-direction: column; justify-content: space-between; }
   .calc-row { display: grid; gap: 10px; margin-bottom: 12px; }
   .field-label { display: grid; gap: 5px; font-size: 12px; font-weight: 600; color: var(--text-secondary); }
@@ -254,7 +254,7 @@
   .equiv-item span { font-size: 11px; font-weight: 600; color: var(--text-secondary); }
   .equiv-item strong { font: 600 13.5px/1.2 "JetBrains Mono", monospace; color: var(--text-primary); overflow-wrap: anywhere; }
 
-  /* UVC Credit Calculator */
+  /* Calculadora de créditos UVC */
   .uvc-calc-card { margin-bottom: 18px; }
   .uvc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: stretch; }
   .uvc-pane {
@@ -284,7 +284,7 @@
   .uvc-highlight.neutral .uvc-big { color: var(--text-primary); }
   .uvc-sub { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; font-size: 12px; color: var(--text-secondary); }
 
-  /* Historical Table */
+  /* Tabla histórica */
   .table-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .table-controls label { font-size: 12px; color: var(--text-secondary); display: inline-flex; align-items: center; gap: 5px; }
   .table-wrap { max-height: 390px; overflow: auto; border: 1px solid var(--border); border-radius: 10px; }
@@ -297,7 +297,7 @@
   tbody tr:hover { background: var(--surface-2); }
   tbody tr:last-child td { border-bottom: 0; }
 
-  /* Modal (Admin Panel) */
+  /* Ventana modal (Panel Admin) */
   .modal-backdrop {
     display: none; position: fixed; inset: 0; z-index: 50;
     background: rgba(15, 23, 42, .55); backdrop-filter: blur(3px);
@@ -852,7 +852,7 @@ function setStatus(kind, text) {
 function showBanner(kind, html) { const b = $('banner'); b.className = 'banner show ' + kind; b.innerHTML = `<span>${html}</span>`; }
 function hideBanner() { $('banner').className = 'banner'; }
 
-/* ---------- Render KPI Cards ---------- */
+/* ---------- Renderizar tarjetas KPI ---------- */
 function sourceLabel(l, k) {
   if (l && l.stale && l.stale.includes(k)) return { text: 'Últ. conocido', cls: 'warn' };
   const s = l && l.sources && l.sources[k];
