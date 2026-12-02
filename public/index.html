@@ -1047,31 +1047,36 @@ function renderConverter() {
     return;
   }
 
-  const uvcRate = l.uvc || l.idi || 1;
+  // Usar exactamente los valores de 4 decimales mostrados en las tarjetas del dashboard
+  const rUsd = Number(Number(l.usd).toFixed(4));
+  const rEur = Number(Number(l.eur).toFixed(4));
+  const rUvc = Number(Number(l.uvc || l.idi || 1).toFixed(4));
+
   const toBs = {
     bs: amt,
-    usd: amt * l.usd,
-    eur: amt * l.eur,
-    uvc: amt * uvcRate,
+    usd: amt * rUsd,
+    eur: amt * rEur,
+    uvc: amt * rUvc,
   };
   const bsAmount = toBs[from];
 
   const all = {
     bs: bsAmount,
-    usd: bsAmount / l.usd,
-    eur: bsAmount / l.eur,
-    uvc: l.uvc || l.idi ? bsAmount / uvcRate : null,
+    usd: bsAmount / rUsd,
+    eur: bsAmount / rEur,
+    uvc: l.uvc || l.idi ? bsAmount / rUvc : null,
   };
 
-  const decFor = k => (k === 'uvc' ? 4 : 2);
+  const nfInput = Number(amt).toLocaleString('es-VE', { minimumFractionDigits: 0, maximumFractionDigits: 4 });
+  const verb = amt === 1 ? 'equivale a' : 'equivalen a';
   const targetVal = all[to];
-  $('convFormula').textContent = `${nf(amt, decFor(from))} ${CURR_LABELS[from]} equivalen a`;
-  $('convOut').textContent = targetVal != null ? `${nf(targetVal, decFor(to))} ${CURR_LABELS[to]}` : 'UVC no disponible';
+  $('convFormula').textContent = `${nfInput} ${CURR_LABELS[from]} ${verb}`;
+  $('convOut').textContent = targetVal != null ? `${nf(targetVal, 4)} ${CURR_LABELS[to]}` : 'UVC no disponible';
 
   $('equivGrid').innerHTML = [
-    ['bs', 'Bolívares (Bs.)', 2],
-    ['usd', 'Dólar BCV (USD)', 2],
-    ['eur', 'Euro BCV (EUR)', 2],
+    ['bs', 'Bolívares (Bs.)', 4],
+    ['usd', 'Dólar BCV (USD)', 4],
+    ['eur', 'Euro BCV (EUR)', 4],
     ['uvc', 'Crédito (UVC)', 4],
   ].map(([k, title, d]) => `
     <div class="equiv-item">
