@@ -254,6 +254,36 @@
   .equiv-item span { font-size: 11px; font-weight: 600; color: var(--text-secondary); }
   .equiv-item strong { font: 600 13.5px/1.2 "JetBrains Mono", monospace; color: var(--text-primary); overflow-wrap: anywhere; }
 
+  /* UVC Credit Calculator */
+  .uvc-calc-card { margin-bottom: 18px; }
+  .uvc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: stretch; }
+  .uvc-pane {
+    padding: 16px; border-radius: 12px;
+    border: 1px solid var(--border); background: var(--bg);
+    display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+  }
+  .uvc-pane-title { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .uvc-pane-title h3 { margin: 0; font-size: 14px; font-weight: 700; }
+  .formula-pill {
+    font-family: "JetBrains Mono", monospace; font-size: 11.5px; font-weight: 600;
+    padding: 3px 8px; border-radius: 6px;
+    background: var(--surface-2); color: var(--text-secondary); border: 1px solid var(--border);
+  }
+  .uvc-inputs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .uvc-inputs .full { grid-column: 1 / -1; }
+  .inline-input-btn { display: flex; gap: 6px; align-items: center; }
+  .inline-input-btn input, .inline-input-btn select { flex: 1; min-width: 0; font-family: "JetBrains Mono", monospace; font-weight: 600; }
+  .uvc-highlight {
+    padding: 14px; border-radius: 11px;
+    background: var(--surface-1); border: 1px solid var(--good-border);
+    box-shadow: var(--shadow);
+  }
+  .uvc-highlight.neutral { border-color: var(--border-strong); }
+  .uvc-math { font: 500 12px/1.4 "JetBrains Mono", monospace; color: var(--text-secondary); margin-bottom: 4px; overflow-wrap: anywhere; }
+  .uvc-big { font: 700 24px/1.2 "JetBrains Mono", monospace; color: var(--good); overflow-wrap: anywhere; }
+  .uvc-highlight.neutral .uvc-big { color: var(--text-primary); }
+  .uvc-sub { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; font-size: 12px; color: var(--text-secondary); }
+
   /* Historical Table */
   .table-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .table-controls label { font-size: 12px; color: var(--text-secondary); display: inline-flex; align-items: center; gap: 5px; }
@@ -292,6 +322,7 @@
   @media (max-width: 1060px) {
     .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .tools-grid { grid-template-columns: 1fr; }
+    .uvc-grid { grid-template-columns: 1fr; }
   }
   @media (max-width: 580px) {
     .kpis { grid-template-columns: 1fr; }
@@ -299,6 +330,7 @@
     .pair-grid { grid-template-columns: 1fr; }
     .swap-btn { width: 100%; }
     .form-grid { grid-template-columns: 1fr; }
+    .uvc-inputs { grid-template-columns: 1fr; }
     .chart-box { height: 250px; }
   }
 </style>
@@ -437,6 +469,118 @@
       </div>
     </section>
   </div>
+
+  <!-- Calculadora Especializada de UVC (Bolívares ÷ IDI) -->
+  <section class="card uvc-calc-card" aria-label="Calculadora de UVC e Índice de Inversión">
+    <div class="card-head">
+      <div>
+        <h2>Calculadora de UVC por Índice de Inversión (IDI)</h2>
+        <p class="hint">Divide el monto en Bolívares entre el Índice de Inversión (IDI) oficial del BCV para obtener las UVC y simular el pago actualizado</p>
+      </div>
+      <a href="https://www.youtube.com/watch?v=NL47eP7wv8U&t=5s" target="_blank" rel="noopener noreferrer" style="font-size:12.5px;font-weight:600;color:var(--eur);text-decoration:none">Ver guía explicativa BCV ↗</a>
+    </div>
+
+    <div class="uvc-grid">
+      <!-- Paso 1: Bs ÷ IDI = UVC -->
+      <div class="uvc-pane">
+        <div>
+          <div class="uvc-pane-title" style="margin-bottom:10px">
+            <h3>1. Calcular UVC desde Bolívares</h3>
+            <span class="formula-pill">UVC = Bs. ÷ IDI</span>
+          </div>
+
+          <div class="uvc-inputs">
+            <label class="field-label full">
+              Monto en Bolívares (Bs.)
+              <div class="inline-input-btn">
+                <input type="number" id="uvcBsInput" value="10000" min="0" step="any" inputmode="decimal">
+              </div>
+            </label>
+            <div class="chips full" id="uvcQuickBs">
+              <button type="button" class="chip" data-val="1000">1.000 Bs.</button>
+              <button type="button" class="chip" data-val="10000">10.000 Bs.</button>
+              <button type="button" class="chip" data-val="50000">50.000 Bs.</button>
+              <button type="button" class="chip" data-val="100000">100.000 Bs.</button>
+            </div>
+
+            <label class="field-label">
+              Índice de Inversión (IDI)
+              <div class="inline-input-btn">
+                <input type="number" id="uvcIdiOrigin" min="0.0001" step="0.0001" inputmode="decimal">
+                <button type="button" id="btnIdiToday" class="sm" title="Restaurar el IDI oficial vigente del BCV">Hoy</button>
+              </div>
+            </label>
+
+            <label class="field-label">
+              O elegir IDI por fecha histórica
+              <select id="uvcDateOrigin">
+                <option value="">IDI vigente actual</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="uvc-highlight">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px">
+            <span style="font-size:12px;font-weight:600;color:var(--text-secondary)">Resultado en Unidad de Valor de Crédito</span>
+            <button type="button" id="btnCopyUvc" class="copy-btn">Copiar UVC</button>
+          </div>
+          <div class="uvc-math" id="uvcMathOrigin">—</div>
+          <div class="uvc-big" id="uvcResultOut">—</div>
+          <div class="uvc-sub">
+            <span id="uvcPrecisionHint">Precisión completa: —</span>
+            <span id="uvcUsdHint">Ref. USD BCV: —</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paso 2: Liquidación / Pago en Bs (UVC × IDI pago) -->
+      <div class="uvc-pane">
+        <div>
+          <div class="uvc-pane-title" style="margin-bottom:10px">
+            <h3>2. Valoración al Día de Pago (UVC → Bs.)</h3>
+            <span class="formula-pill">Bs. = UVC × IDI pago</span>
+          </div>
+
+          <div class="uvc-inputs">
+            <label class="field-label">
+              UVC a valorar / pagar
+              <div class="inline-input-btn">
+                <input type="number" id="uvcUnitsPay" min="0" step="0.0001" inputmode="decimal" title="Por defecto usa las UVC calculadas en el paso 1; escribe aquí si deseas valorar otra cuota en UVC">
+                <button type="button" id="btnSyncUvc" class="sm" title="Usar las UVC calculadas en el paso 1">Auto</button>
+              </div>
+            </label>
+
+            <label class="field-label">
+              IDI en la fecha de pago
+              <div class="inline-input-btn">
+                <input type="number" id="uvcIdiPay" min="0.0001" step="0.0001" inputmode="decimal">
+                <button type="button" id="btnIdiPayToday" class="sm" title="Usar el IDI vigente de hoy">Hoy</button>
+              </div>
+            </label>
+
+            <label class="full" style="font-size:12px;color:var(--text-secondary);display:inline-flex;align-items:center;gap:6px;cursor:pointer;margin-top:4px">
+              <input type="checkbox" id="uvcFloorRule" checked>
+              Aplicar salvaguarda BCV (si el IDI de pago es menor al inicial, se mantiene el IDI inicial)
+            </label>
+          </div>
+        </div>
+
+        <div class="uvc-highlight neutral">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px">
+            <span style="font-size:12px;font-weight:600;color:var(--text-secondary)">Monto equivalente en Bolívares</span>
+            <button type="button" id="btnCopyUvcSummary" class="copy-btn">Copiar resumen</button>
+          </div>
+          <div class="uvc-math" id="uvcMathPay">—</div>
+          <div class="uvc-big" id="uvcPayBsOut">—</div>
+          <div class="uvc-sub">
+            <span id="uvcDiffOut">Variación por indexación: —</span>
+            <span id="uvcFloorNotice"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- Tabla Histórica Descargable en CSV -->
   <section class="card">
@@ -960,6 +1104,8 @@ function render() {
   renderKpis();
   renderChart();
   renderConverter();
+  syncUvcCalculatorDefaults();
+  renderUvcCalculator();
   renderTable();
 }
 
@@ -1083,6 +1229,139 @@ $('btnSwap').onclick = () => {
 $('btnCopyCalc').onclick = () => {
   const txt = `${$('convFormula').textContent} ${$('convOut').textContent}`;
   copyText(txt, $('btnCopyCalc'), 'Copiar resultado');
+};
+
+/* ---------- Calculadora UVC (Bolívares ÷ IDI) ---------- */
+const uvcCalcState = { customOriginIdi: false, customPayIdi: false, customUnits: false };
+
+function syncUvcCalculatorDefaults() {
+  const l = state.latest;
+  const currentIdi = l && (l.idi || l.uvc);
+  if (currentIdi != null && isFinite(currentIdi)) {
+    if (!uvcCalcState.customOriginIdi && !$('uvcDateOrigin').value) {
+      $('uvcIdiOrigin').value = Number(currentIdi).toFixed(4);
+    }
+    if (!uvcCalcState.customPayIdi) {
+      $('uvcIdiPay').value = Number(currentIdi).toFixed(4);
+    }
+  }
+
+  // Poblar selector de fechas históricas con IDI disponible
+  const sel = $('uvcDateOrigin');
+  const prevVal = sel.value;
+  const validRows = state.history.filter(r => r.idi != null && isFinite(r.idi)).slice().reverse();
+  sel.innerHTML = '<option value="">IDI vigente actual' + (currentIdi ? ` (${nf(currentIdi, 4)})` : '') + '</option>'
+    + validRows.slice(0, 120).map(r => `<option value="${r.idi}" data-date="${r.date}">${r.date} — IDI ${nf(r.idi, 4)}</option>`).join('');
+  if (prevVal) sel.value = prevVal;
+}
+
+function renderUvcCalculator() {
+  const l = state.latest;
+  const bs = parseFloat($('uvcBsInput').value);
+  const idiOrigin = parseFloat($('uvcIdiOrigin').value);
+  const idiPayRaw = parseFloat($('uvcIdiPay').value);
+  const useFloor = $('uvcFloorRule').checked;
+
+  if (!isFinite(bs) || bs < 0 || !isFinite(idiOrigin) || idiOrigin <= 0) {
+    $('uvcMathOrigin').textContent = 'Ingresa un monto en Bs. y un IDI mayor a cero';
+    $('uvcResultOut').textContent = '—';
+    $('uvcPrecisionHint').textContent = 'Precisión completa: —';
+    $('uvcUsdHint').textContent = 'Ref. USD BCV: —';
+    $('uvcPayBsOut').textContent = '—';
+    $('uvcMathPay').textContent = '—';
+    $('uvcDiffOut').textContent = 'Variación por indexación: —';
+    $('uvcFloorNotice').textContent = '';
+    return;
+  }
+
+  const uvcExact = bs / idiOrigin;
+  $('uvcMathOrigin').textContent = `${nf(bs, 2)} Bs. ÷ ${nf(idiOrigin, 4)} IDI =`;
+  $('uvcResultOut').textContent = `${nf(uvcExact, 4)} UVC`;
+  $('uvcPrecisionHint').textContent = `8 dec.: ${nf(uvcExact, 8)} UVC`;
+  $('uvcUsdHint').textContent = l && l.usd ? `Ref. USD BCV: ${nf(bs / l.usd, 2)} USD` : '';
+
+  if (!uvcCalcState.customUnits) {
+    $('uvcUnitsPay').value = uvcExact.toFixed(4);
+  }
+
+  const unitsToPay = uvcCalcState.customUnits ? parseFloat($('uvcUnitsPay').value) : uvcExact;
+  if (!isFinite(unitsToPay) || unitsToPay < 0 || !isFinite(idiPayRaw) || idiPayRaw <= 0) {
+    $('uvcPayBsOut').textContent = '—';
+    $('uvcMathPay').textContent = 'Ingresa UVC e IDI de pago válidos';
+    return;
+  }
+
+  const floorApplied = useFloor && idiPayRaw < idiOrigin;
+  const effectiveIdiPay = floorApplied ? idiOrigin : idiPayRaw;
+  const bsPay = unitsToPay * effectiveIdiPay;
+  const baseBsForUnits = unitsToPay * idiOrigin;
+  const diffBs = bsPay - baseBsForUnits;
+  const diffPct = baseBsForUnits > 0 ? (diffBs / baseBsForUnits) * 100 : 0;
+
+  $('uvcMathPay').textContent = `${nf(unitsToPay, 4)} UVC × ${nf(effectiveIdiPay, 4)} IDI =`;
+  $('uvcPayBsOut').textContent = `${nf(bsPay, 2)} Bs.`;
+  const sign = diffBs > 0 ? '+' : '';
+  $('uvcDiffOut').textContent = `Indexación: ${sign}${nf(diffBs, 2)} Bs. (${sign}${diffPct.toFixed(2)}%)`;
+  $('uvcDiffOut').style.color = diffBs > 0.005 ? css('--warn') : css('--text-secondary');
+  $('uvcFloorNotice').textContent = floorApplied ? 'Salvaguarda BCV aplicada (IDI inicial)' : (l && l.usd ? `Ref. hoy: ${nf(bsPay / l.usd, 2)} USD` : '');
+}
+
+$('uvcBsInput').oninput = renderUvcCalculator;
+$('uvcQuickBs').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  $('uvcBsInput').value = b.dataset.val;
+  renderUvcCalculator();
+};
+$('uvcIdiOrigin').oninput = () => {
+  uvcCalcState.customOriginIdi = true;
+  $('uvcDateOrigin').value = '';
+  renderUvcCalculator();
+};
+$('uvcDateOrigin').onchange = e => {
+  const v = e.target.value;
+  if (v) {
+    uvcCalcState.customOriginIdi = true;
+    $('uvcIdiOrigin').value = Number(v).toFixed(4);
+  } else {
+    uvcCalcState.customOriginIdi = false;
+    syncUvcCalculatorDefaults();
+  }
+  renderUvcCalculator();
+};
+$('btnIdiToday').onclick = () => {
+  uvcCalcState.customOriginIdi = false;
+  $('uvcDateOrigin').value = '';
+  syncUvcCalculatorDefaults();
+  renderUvcCalculator();
+};
+$('uvcUnitsPay').oninput = () => {
+  uvcCalcState.customUnits = true;
+  renderUvcCalculator();
+};
+$('btnSyncUvc').onclick = () => {
+  uvcCalcState.customUnits = false;
+  renderUvcCalculator();
+};
+$('uvcIdiPay').oninput = () => {
+  uvcCalcState.customPayIdi = true;
+  renderUvcCalculator();
+};
+$('btnIdiPayToday').onclick = () => {
+  uvcCalcState.customPayIdi = false;
+  syncUvcCalculatorDefaults();
+  renderUvcCalculator();
+};
+$('uvcFloorRule').onchange = renderUvcCalculator;
+
+$('btnCopyUvc').onclick = () => {
+  const bs = parseFloat($('uvcBsInput').value);
+  const idi = parseFloat($('uvcIdiOrigin').value);
+  if (!isFinite(bs) || !isFinite(idi) || idi <= 0) return;
+  copyText((bs / idi).toFixed(4), $('btnCopyUvc'), 'Copiar UVC');
+};
+$('btnCopyUvcSummary').onclick = () => {
+  const txt = `Cálculo UVC BCV: ${$('uvcMathOrigin').textContent} ${$('uvcResultOut').textContent} | Pago: ${$('uvcMathPay').textContent} ${$('uvcPayBsOut').textContent} (${$('uvcDiffOut').textContent})`;
+  copyText(txt, $('btnCopyUvcSummary'), 'Copiar resumen');
 };
 
 /* ---------- Panel Admin ---------- */
