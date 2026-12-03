@@ -12,10 +12,25 @@ const fmt = (n, min = 2, max = 4) => n == null ? 'no disponible'
 const fmtVal = (k, n) => fmt(n, k === 'uvc' || k === 'idi' ? 4 : 2, DECIMALS[k] || 4);
 const fmtPct = p => p == null ? '' : `${p >= 0 ? '▲' : '▼'} ${Math.abs(p).toFixed(2)}%`;
 
+// Zona horaria del reporte. En Vercel process.env.TZ vale ":UTC", que no es válido para Intl,
+// así que solo se usa si es un nombre IANA válido; si no, se usa la hora de Venezuela.
+function reportTimeZone() {
+  const tz = String(process.env.TZ || '').replace(/^:/, '');
+  try {
+    if (tz && tz !== 'UTC') {
+      new Intl.DateTimeFormat('es-VE', { timeZone: tz });
+      return tz;
+    }
+  } catch {
+    // zona horaria inválida: se usa la de Venezuela
+  }
+  return 'America/Caracas';
+}
+
 function fmtUpdatedAt(fetchedAt) {
   if (!fetchedAt) return '';
   return new Date(fetchedAt).toLocaleString('es-VE', {
-    timeZone: process.env.TZ || 'America/Caracas',
+    timeZone: reportTimeZone(),
     day: '2-digit', month: '2-digit', year: 'numeric',
     hour: '2-digit', minute: '2-digit',
   });
