@@ -1,5 +1,5 @@
-# Envío diario desde GitHub Actions (no necesitas tener tu PC encendida).
-# Configura los secretos en: Settings > Secrets and variables > Actions.
+# Respaldo diario del histórico en el repositorio (sin enviar correos ni WhatsApp).
+# El envío diario del reporte lo hace Vercel Cron (/api/cron), que ya tiene las credenciales.
 # Hora: cron en UTC. 13:00 UTC = 9:00 a. m. en Venezuela (UTC-4), de lunes a viernes.
 name: Indicadores BCV diarios
 
@@ -18,27 +18,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
       - run: npm ci || npm install
-      - name: Consultar BCV y enviar resumen
+      - name: Consultar BCV y guardar histórico (sin notificaciones)
         env:
           TZ: America/Caracas
-          SMTP_HOST: ${{ secrets.SMTP_HOST }}
-          SMTP_PORT: ${{ secrets.SMTP_PORT }}
-          SMTP_SECURE: ${{ secrets.SMTP_SECURE }}
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_PASS: ${{ secrets.SMTP_PASS }}
-          MAIL_FROM: ${{ secrets.MAIL_FROM }}
-          MAIL_TO: ${{ secrets.MAIL_TO }}
-          WHATSAPP_PROVIDER: ${{ secrets.WHATSAPP_PROVIDER }}
-          WHATSAPP_PHONE: ${{ secrets.WHATSAPP_PHONE }}
-          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
-          TWILIO_ACCOUNT_SID: ${{ secrets.TWILIO_ACCOUNT_SID }}
-          TWILIO_AUTH_TOKEN: ${{ secrets.TWILIO_AUTH_TOKEN }}
-          TWILIO_WHATSAPP_FROM: ${{ secrets.TWILIO_WHATSAPP_FROM }}
-          BCV_ALLOW_INSECURE_TLS: ${{ secrets.BCV_ALLOW_INSECURE_TLS }}
-        run: node scripts/daily.js
+          BCV_ALLOW_INSECURE_TLS: 'true'
+        run: node scripts/daily.js --no-notify
       - name: Guardar histórico
         if: always()
         run: |
