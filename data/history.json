@@ -4415,5 +4415,22 @@
     "eur": 1012.29243472,
     "uvc": 4.53960976,
     "idi": 4.53960976
+  },
+  {
+    "date": "2026-12-03",
+    "fetchedAt": "2026-12-03T15:30:01.866Z",
+    "bcvError": "No se pudo leer https://www.bcv.org.ve/ tras 3 intentos: fetch failed (UNABLE_TO_VERIFY_LEAF_SIGNATURE)",
+    "stale": [
+      "uvc",
+      "idi"
+    ],
+    "sources": {
+      "usd": "respaldo",
+      "eur": "respaldo"
+    },
+    "usd": 934.2954,
+    "eur": 1014.6634903,
+    "uvc": 4.53960976,
+    "idi": 4.53960976
   }
 ]
